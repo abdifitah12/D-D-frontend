@@ -58,7 +58,7 @@ export default function Home() {
               <span className="italic font-light text-accent">Do Not Disturb.</span>
             </h1>
             <p className="text-primary-foreground/80 text-lg md:text-xl leading-relaxed mb-10 max-w-lg animate-fade-up delay-200">
-              Step into our cozy sanctuary in Etobicoke. Handcrafted specialty lattes, signature milk cakes, and a warm retreat from the busy world.
+              Step into our cozy sanctuary in Toronto. Handcrafted specialty lattes, signature milk cakes, and a warm retreat from the busy world.
             </p>
             <div className="flex flex-wrap gap-4 animate-fade-up delay-300">
               <Link href="/menu" className="bg-accent text-primary-foreground px-8 py-4 rounded-full font-medium transition-all hover:bg-accent/90 shadow-lg shadow-accent/20">

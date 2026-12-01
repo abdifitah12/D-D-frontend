@@ -49,7 +49,7 @@ export default function Navbar() {
   return (
     <>
       <div className="bg-primary text-primary-foreground text-center text-xs py-2 tracking-widest uppercase font-medium">
-        Open daily in Etobicoke &nbsp;·&nbsp; <a href="tel:+14166881450" className="hover:text-accent transition-colors">416-688-1450</a>
+        Open daily in Toronto &nbsp;·&nbsp; <a href="tel:+14166881450" className="hover:text-accent transition-colors">416-688-1450</a>
       </div>
 
       <header className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? "glass-nav py-2" : "bg-background py-4"}`}>

@@ -55,8 +55,8 @@ export default function Footer() {
         <div className="md:col-span-4">
           <h4 className="font-serif text-lg mb-6">Visit Us</h4>
           <address className="not-italic text-primary-foreground/70 mb-6 space-y-1">
-            <p>2102 Kipling Ave Unit 10</p>
-            <p>Etobicoke, ON M9W 4K5</p>
+            <p>6923 Steeles Ave W, Unit 2</p>
+            <p>Toronto, Ontario</p>
           </address>
           <div className="space-y-2 text-primary-foreground/70 text-sm">
             <div className="flex justify-between">

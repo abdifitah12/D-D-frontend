@@ -93,7 +93,7 @@ export default function CustomerAuth() {
             </p>
           </div>
           <p className="relative text-sm text-primary-foreground/50">
-            Diriye & Delights · Etobicoke, Ontario
+            Diriye & Delights · Toronto, Ontario
           </p>
         </aside>
 
