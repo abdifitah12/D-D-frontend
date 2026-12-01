@@ -57,12 +57,12 @@ const FAQS = [
       <p>
         You can find DnD Cafe at{" "}
         <a
-          href="https://www.google.com/maps/search/?api=1&query=2102+Kipling+Ave+Unit+10+Etobicoke+ON+M9W+4K5"
+          href="https://www.google.com/maps/search/?api=1&query=6923+Steeles+Ave+W+Unit+2+Etobicoke+ON+M9W+6K7"
           target="_blank"
           rel="noreferrer"
           className="text-primary font-medium hover:text-accent hover:underline"
         >
-          2102 Kipling Ave, Unit 10, Etobicoke, ON M9W 4K5
+          6923 Steeles Ave W, Unit 2, Etobicoke, ON M9W 6K7
         </a>
         . We look forward to welcoming you.
       </p>

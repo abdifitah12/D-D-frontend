@@ -64,8 +64,8 @@ export default function Contact() {
               <div className="bg-white rounded-2xl border border-border p-8 shadow-sm">
                 <address className="not-italic text-muted-foreground font-sans mb-8">
                   <p className="font-medium text-primary text-lg mb-2">DnD Cafe</p>
-                  <p>2102 Kipling Ave Unit 10</p>
-                  <p>Etobicoke, ON M9W 4K5</p>
+                  <p>6923 Steeles Ave W, Unit 2</p>
+                  <p>Etobicoke, ON M9W 6K7</p>
                   <a href="tel:+14166881450" className="inline-block mt-4 text-primary hover:text-accent font-medium">
                     416-688-1450
                   </a>
