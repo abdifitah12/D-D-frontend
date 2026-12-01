@@ -17,6 +17,7 @@ import CustomerAuth from "@/pages/CustomerAuth";
 import LiveChat from "@/pages/LiveChat";
 import SupportChat from "@/pages/SupportChat";
 import IntroSplash from "@/components/IntroSplash";
+import RelocationGate from "./components/RelocationGate";
 import { Toaster } from "sonner";
 
 function NotFound() {
@@ -78,9 +79,11 @@ export default function App() {
   return (
     <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <ScrollToTop />
+      <RelocationGate>
       <IntroSplash />
       <Toaster position="bottom-right" toastOptions={{ className: "font-sans" }} />
       <Router />
+      </RelocationGate>
     </WouterRouter>
   );
 }
